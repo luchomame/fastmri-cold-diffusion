@@ -1,0 +1,10 @@
+*.ckpt
+*.pkl
+
+.env
+.env.local
+*.env.*
+.vscode
+__pycache__/
+
+events.out.tfevents.*
