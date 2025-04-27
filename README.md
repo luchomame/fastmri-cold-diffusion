@@ -22,7 +22,6 @@ Each folder in this repository corresponds to a major section of the paper.
 
 - **naive_roi_weighted/**
   - Implementation of the initial Naive ROI-Weighted Loss approach.
-  - Includes validation scripts for testing the impact of upweighted loss inside the manually selected ROI.
 
 - **sobel_roi_weighted/**
   - Extension of the ROI-Weighted Loss approach using Sobel edge detection to automate ROI selection.
